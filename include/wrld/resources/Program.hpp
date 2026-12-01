@@ -63,6 +63,8 @@ namespace wrld::rsc {
 
         void set_uniform(const std::string &uniform, float value) const;
 
+        void set_uniform(const std::string &uniform, double value) const;
+
         void set_uniform(const std::string &uniform, int value) const;
 
         void set_uniform(const std::string &uniform, unsigned value) const;

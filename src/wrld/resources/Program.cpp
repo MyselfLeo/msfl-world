@@ -93,6 +93,14 @@ namespace wrld::rsc {
 
         glUniform1f(uniform_loc, value);
     }
+    void Program::set_uniform(const std::string &uniform, const double value) const {
+        const GLint uniform_loc = glGetUniformLocation(gl_program, uniform.c_str());
+        if (uniform_loc == -1) {
+            return;
+        }
+
+        glUniform1d(uniform_loc, value);
+    }
 
     void Program::set_uniform(const std::string &uniform, const int value) const {
         const GLint uniform_loc = glGetUniformLocation(gl_program, uniform.c_str());
