@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.21)
 project(msfl_world VERSION 0.4.0)
 
 set(CMAKE_CXX_STANDARD 26)
@@ -136,15 +136,20 @@ include_directories(lib/stb_image)
 message("----- MSFL-WORLD -----")
 include(cmake/configure_msflw.cmake)
 
-# Doxygen documentation
-find_package(Doxygen QUIET)
 
-if (Doxygen_FOUND)
-    message(STATUS "Doxygen found")
-    doxygen_add_docs(msfl_world_doc ${HEADERS})
-else ()
-    message(STATUS "Doxygen not found")
-endif ()
+if (PROJECT_IS_TOP_LEVEL)
+        message(STATUS "msfl-world is top-level, we want to build documentation")
+        find_package(Doxygen QUIET)
+
+        if (Doxygen_FOUND)
+                message(STATUS "Doxygen found, documentation will be built")
+                doxygen_add_docs(msfl_world_doc ${HEADERS})
+        
+                add_dependencies(msfl_world msfl_world_doc)
+        else ()
+                message(STATUS "Doxygen not found")
+        endif ()
+endif()
 
 
 
