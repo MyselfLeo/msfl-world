@@ -10,6 +10,7 @@ imgui*.ini
 
 ## CMake build directory
 /cmake-build-*
+build/
 
 ## Misc output files
 *.out
