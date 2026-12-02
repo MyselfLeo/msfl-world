@@ -136,6 +136,17 @@ include_directories(lib/stb_image)
 message("----- MSFL-WORLD -----")
 include(cmake/configure_msflw.cmake)
 
-target_include_directories(msfl_world PUBLIC lib/stb_image include)
+# Doxygen documentation
+find_package(Doxygen QUIET)
 
+if (Doxygen_FOUND)
+    message(STATUS "Doxygen found")
+    doxygen_add_docs(msfl_world_doc ${HEADERS})
+else ()
+    message(STATUS "Doxygen not found")
+endif ()
+
+
+
+target_include_directories(msfl_world PUBLIC lib/stb_image include)
 target_compile_definitions(msfl_world PRIVATE MSFL_WORLD_VERSION="${msfl_world_VERSION}")
