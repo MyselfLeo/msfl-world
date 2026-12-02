@@ -9,17 +9,7 @@
 
 namespace wrld::obj {
 
-    /// Box guarranted to be aligned to the axis of its local-space.
-    ///    6           upper
-    ///      +---------+
-    ///     /|        /|
-    /// 4  / |     5 / |
-    ///   +---------+  |              y
-    ///   |  +----- | -+              |  z
-    ///   | / 2     | /  3            | /
-    ///   |/        |/                |/
-    ///   +---------+                 +--- x
-    /// lower        1
+    /// Box guarranted to be aligned to the axis of its local-space
     class AABoundingBox : public GeoRequestable {
     public:
         /// Empty bounding-box with its lower coordinates to FLT_MAX and

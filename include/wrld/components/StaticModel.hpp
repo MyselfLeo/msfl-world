@@ -9,6 +9,7 @@
 #include <wrld/resources/Model.hpp>
 
 namespace wrld::cpt {
+    
     /// Defines a model for an entity.
     /// This model will be used to render the entity in the virtual world.
     class StaticModel final : public Component {

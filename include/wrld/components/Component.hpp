@@ -19,6 +19,7 @@ namespace wrld {
     template<ResourceConcept>
     class Rc;
 
+    /// Components can be attached to an Entity to customize its behaviour.
     class Component : public std::enable_shared_from_this<Component> {
     public:
         virtual ~Component() = default;

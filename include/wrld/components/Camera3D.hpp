@@ -15,12 +15,13 @@
 #include "Environment3D.hpp"
 
 namespace wrld::cpt {
+    /// Projection mode for cpt::Camera3D
     enum class ProjectionMode {
         Perspective,
         Orthographic,
     };
 
-    /// Attach a camera to the Entity.
+    /// Adds a Camera to the entity, enabling rendering from this entity POV
     class Camera3D final : public Component {
     public:
         using required_components = std::tuple<Transform>;

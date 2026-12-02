@@ -34,6 +34,7 @@ namespace wrld::obj {
     typedef GLuint VertexID;
     typedef GLuint ElementID;
 
+    /// Stores a 3D Mesh made of triangles
     class Mesh {
     public:
         /// Create an empty mesh with a given primitive type.

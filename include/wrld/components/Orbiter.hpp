@@ -13,6 +13,8 @@
 namespace wrld::cpt {
     enum OrbiterMode { WORLD_POINT, ENTITY };
 
+    /// Allows an Entity to move around a target (either a point in space or another entity),
+    /// always look torwards it
     class Orbiter final : public Component {
     public:
         using required_components = std::tuple<Transform>;

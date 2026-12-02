@@ -10,6 +10,7 @@
 
 namespace wrld::cpt {
 
+    /// Allows A component to be controlled via ZQSD + mouse control
     class FPSControl final : public Component {
     public:
         using required_components = std::tuple<Transform>;

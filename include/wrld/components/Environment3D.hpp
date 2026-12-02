@@ -12,7 +12,7 @@
 namespace wrld::cpt {
     class Camera3D;
 
-    /// intensity - Value from 0 to 1.
+    /// Specify the ambiant lighting of the environment
     struct AmbiantLight {
         AmbiantLight();
         AmbiantLight(const glm::vec3 &color, float intensity);
@@ -21,8 +21,8 @@ namespace wrld::cpt {
         float intensity;
     };
 
-    /// Represent a rendering context for an environment.
-    /// Specifies ambiant light, cubemap, etc.
+    /// Represent a rendering context for an environment,
+    /// specifying ambiant light, cubemap, etc
     class Environment3D final : public Component {
     public:
         using required_components = std::tuple<Camera3D>;

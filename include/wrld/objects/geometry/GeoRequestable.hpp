@@ -12,6 +12,7 @@ namespace wrld::obj {
     class Ray;
     class AABoundingBox;
 
+    /// A GeoRequestable object offers specific geometrical functions.
     class GeoRequestable {
     public:
         virtual ~GeoRequestable() = default;

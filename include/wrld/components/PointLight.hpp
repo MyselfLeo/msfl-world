@@ -11,7 +11,8 @@
 
 namespace wrld::cpt {
 
-    /// intensity - Value from 0 to +inf. The bigger, the more energy the light emits.
+    /// A PointLight provides lighting from a specific point in
+    /// all directions
     class PointLight final : public Component {
     public:
         using required_components = std::tuple<Transform>;

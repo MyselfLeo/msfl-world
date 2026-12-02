@@ -11,7 +11,7 @@ namespace wrld::obj {
     class Mesh;
     class AABoundingBox;
 
-    /// Box defined by 8 vertices (see Box::vertices()).
+    /// Box defined by 8 vertices
     class Box {
     public:
         virtual ~Box() = default;

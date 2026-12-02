@@ -9,8 +9,9 @@
 #include <glm/vec3.hpp>
 
 namespace wrld::cpt {
-    ///
-    /// intensity - Value from 0 to 1.
+
+    /// A DirectionalLight provides lighting at a specific angle,
+    /// as if it was infinitely far from the scene
     class DirectionalLight final : public Component {
     public:
         using required_components = std::tuple<Transform>;

@@ -13,12 +13,14 @@
 #include <wrld/concepts.hpp>
 
 namespace wrld::obj {
+    /// Leaf in a BVHierarchy
     struct BVHLeaf {
         explicit BVHLeaf(const std::span<unsigned> &element_ids);
 
         std::span<unsigned> element_ids;
     };
 
+    /// Node in a BVHierarchy
     template<GeoRequestableConcept O>
     struct BVHNode {
         explicit BVHNode(std::span<unsigned> element_ids, const std::vector<O> &elements,
